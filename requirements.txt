@@ -145,7 +145,7 @@ pydantic>=1.9.0
 pydantic_core>=2.18.2
 pydeck==0.9.1
 pyee==11.1.0
-Pygments==2.18.0
+Pygments==2.20.0
 pylcs==0.1.1
 pyparsing==3.1.2
 pypdf==4.2.0
